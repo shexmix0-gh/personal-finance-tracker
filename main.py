@@ -6,9 +6,13 @@ user_name = input("What is your name? ")
 print(f"Hello, {user_name}!")
 
 income = float(input("Enter your monthly income: "))
-expenses = float(input("Enter your monthly expenses: "))
+expenses0 = float(input("Enter your monthly expenses: "))
+expenses1 = float(input("Enter Food expenses:"))
+expenses2 =(float(input("Enter Transport expenses:")))
+expenses3 =(float(input("Enter other expenses:")))
+totalexpenses = expenses0 + expenses1 + expenses2 + expenses3
 
-savings = income - expenses
+savings = income - totalexpenses
 
 print("Your monthly savings are:", savings)
 
